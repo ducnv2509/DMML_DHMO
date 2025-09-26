@@ -1,0 +1,1 @@
+package com.example.libcluster; public class EnsembleClustering { public static int[] majorityVote(int[] a, int[] b, int[] c) { int n=a.length; int[] res=new int[n]; for(int i=0;i<n;i++){ if(b[i]==c[i] && b[i]!=-1) res[i]=b[i]; else if(a[i]==b[i] && a[i]!=-1) res[i]=a[i]; else if(a[i]==c[i] && a[i]!=-1) res[i]=a[i]; else res[i]=a[i]; } return res; } }

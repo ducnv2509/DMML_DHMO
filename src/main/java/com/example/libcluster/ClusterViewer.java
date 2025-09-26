@@ -1,0 +1,1 @@
+package com.example.libcluster; public class ClusterViewer { public static void open(java.util.List<String> names, int[] labels) { System.out.println("[UI] Launch placeholder"); } }
